@@ -1,0 +1,39 @@
+[[pages]]
+path = "app.py"
+name = "STMM Overview"
+icon = "\U0001f9e0"
+
+[[pages]]
+path = "pages/1_Executive_Dashboard.py"
+name = "Executive Dashboard"
+icon = "\U0001f4ca"
+
+[[pages]]
+path = "pages/2_Tech_AI_Deep_Dive.py"
+name = "Tech AI Deep Dive"
+icon = "\U0001f9e0"
+
+[[pages]]
+path = "pages/3_Cross_Comparison.py"
+name = "Cross Comparison"
+icon = "\U0001f50d"
+
+[[pages]]
+path = "pages/4_IC_Briefing.py"
+name = "IC Briefing"
+icon = "\U0001f4cb"
+
+[[pages]]
+path = "pages/5_Scoring_Detail.py"
+name = "Scoring Detail"
+icon = "\U0001f3af"
+
+[[pages]]
+path = "pages/6_Benchmark_Reference.py"
+name = "Benchmark Reference"
+icon = "\U0001f4d6"
+
+[[pages]]
+path = "pages/7_Help_Center.py"
+name = "Help Center"
+icon = "\u2753"
